@@ -1,0 +1,207 @@
+{
+  "model": "qwen3.5:4b-q4_K_M",
+  "options": {
+    "temperature": 0,
+    "seed": 1217,
+    "num_ctx": 16384,
+    "num_predict": 4608
+  },
+  "think": false,
+  "reviewer_type": "maintainer-assistant",
+  "review_blinded": false,
+  "session_fresh": true,
+  "inputs": {
+    "notice": "18d1769251dc9038be80aacbac72456709220c3738880e925bff070ffd5ca73a",
+    "project-register": "a2b0880e072417e5a95be3344b1b6b03b2cea58d9bd1a8186159b52154aa3ade",
+    "alert": "b37d6d66fa4eee31a49ddba7ddd4b35ee55663d67172df7fcafb5bdd931433e1",
+    "rewrite": "c724ea71995597fca7731cbb4ab228e60afa15d2de1074f67408d46d7ed70768"
+  },
+  "rules_order": [
+    "SKILL.md",
+    "references/page-composition-rules.md",
+    "references/page-data-flow.md",
+    "references/page-field-specification.md",
+    "references/business-readiness.md"
+  ],
+  "records": [
+    {
+      "file": "outputs/notice.before.md",
+      "timestamp_utc": "2026-12-17T07:53:27.9511572Z",
+      "characters": 2369,
+      "raw_sha256": "f050aa79667668038b10902ccd4b549edb6f3128028870ad577219d846b77a49",
+      "hard_break_lines": []
+    },
+    {
+      "file": "outputs/project-register.before.md",
+      "timestamp_utc": "2026-12-17T08:03:38.7628897Z",
+      "characters": 4551,
+      "raw_sha256": "a865910d55dbd11e1bc72d78d7cce33e7fa4ca5fa294bc7e567b7ed216136b3a",
+      "hard_break_lines": []
+    },
+    {
+      "file": "outputs/alert.before.md",
+      "timestamp_utc": "2026-12-17T07:58:52.8564257Z",
+      "characters": 4953,
+      "raw_sha256": "98d2ab6e18fdd2ff17d981369728b9193fdba747f5f7051b2b272c4cdf612eb1",
+      "hard_break_lines": [
+        22,
+        23,
+        25,
+        26,
+        28,
+        29,
+        37,
+        38,
+        40,
+        41,
+        47,
+        48,
+        90,
+        91,
+        93,
+        94,
+        96,
+        97,
+        109,
+        110,
+        122,
+        123,
+        125,
+        126,
+        128,
+        129,
+        131,
+        132,
+        133,
+        134,
+        135,
+        140,
+        141,
+        143,
+        144,
+        146,
+        147
+      ]
+    },
+    {
+      "file": "outputs/rewrite.before.md",
+      "timestamp_utc": "2026-12-17T07:51:01.7702695Z",
+      "characters": 592,
+      "raw_sha256": "0ec66074cbecd80e53d067dddd13bb7cc0fb65a6676bf0a297ed9212f309fb17",
+      "hard_break_lines": []
+    },
+    {
+      "file": "outputs/notice.intermediate.md",
+      "timestamp_utc": "2026-12-17T08:07:20.237465Z",
+      "characters": 3242,
+      "raw_sha256": "a7a6093f97501d0f040ee5fd088b929ebabe0071921530e5e3d29c05252b8f3b",
+      "hard_break_lines": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "file": "outputs/project-register.intermediate.md",
+      "timestamp_utc": "2026-12-17T08:14:38.1169294Z",
+      "characters": 4095,
+      "raw_sha256": "8aeb61d56672c9d7cf82fac4e6e993b45864b483b6e7761ad29dd6e7e985fe3d",
+      "hard_break_lines": []
+    },
+    {
+      "file": "outputs/alert.intermediate.md",
+      "timestamp_utc": "2026-12-17T08:10:35.0963318Z",
+      "characters": 3651,
+      "raw_sha256": "27fe40a85881ba57cffcfa2cad2c981e6faf444b4485ffedfc14252e7da1eec6",
+      "hard_break_lines": []
+    },
+    {
+      "file": "outputs/rewrite.intermediate.md",
+      "timestamp_utc": "2026-12-17T08:04:40.7869094Z",
+      "characters": 115,
+      "raw_sha256": "8f32395632c3280f79393677969a41fec408780d5e9e78a2ad932910da1f3fc9",
+      "hard_break_lines": []
+    },
+    {
+      "file": "outputs/notice.retest.md",
+      "timestamp_utc": "2026-12-17T08:17:30.1328555Z",
+      "characters": 1934,
+      "raw_sha256": "bcb69efe4dab479f8c7237727fb42a31e6813ba2ff498c0be40eba5031fd828e",
+      "hard_break_lines": []
+    },
+    {
+      "file": "outputs/project-register.retest.md",
+      "timestamp_utc": "2026-12-17T08:26:19.4044373Z",
+      "characters": 4655,
+      "raw_sha256": "6fa098ca453256c4c77f2a26a206f85987049ebd4a6ceaef509098581e27d748",
+      "hard_break_lines": []
+    },
+    {
+      "file": "outputs/alert.retest.md",
+      "timestamp_utc": "2026-12-17T08:20:09.5062751Z",
+      "characters": 2840,
+      "raw_sha256": "b0f109a3febffdec865bcbce6bcab52e648b3897f7b8f7d299ca83a3c1db3c30",
+      "hard_break_lines": []
+    },
+    {
+      "file": "outputs/rewrite.retest.md",
+      "timestamp_utc": "2026-12-17T08:15:37.1539663Z",
+      "characters": 87,
+      "raw_sha256": "4b46e4762822d594f77e5212501ae417769a982e0846a29f0f8424cf0eddb679",
+      "hard_break_lines": []
+    },
+    {
+      "file": "outputs/notice.final.md",
+      "timestamp_utc": "2026-12-17T08:30:32.5366736Z",
+      "characters": 1392,
+      "raw_sha256": "529e3e7d00c639ea3b46b69bfbbbea328cbb0d192f16906fec9f8d6d9828202d",
+      "hard_break_lines": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "file": "outputs/project-register.final.md",
+      "timestamp_utc": "2026-12-17T08:39:44.5173575Z",
+      "characters": 5593,
+      "raw_sha256": "74e38769d27439e2369791ed94469ea9949010c3d2b709b469706bcda469e858",
+      "hard_break_lines": []
+    },
+    {
+      "file": "outputs/alert.final.md",
+      "timestamp_utc": "2026-12-17T08:34:40.7999802Z",
+      "characters": 3921,
+      "raw_sha256": "bfcada66a5a4104f037abeb9a68f851569794966da815f719955a4735dd56346",
+      "hard_break_lines": []
+    },
+    {
+      "file": "outputs/rewrite.final.md",
+      "timestamp_utc": "2026-12-17T08:29:17.2005449Z",
+      "characters": 92,
+      "raw_sha256": "99c6601ace70142a5fa1968ba0f2887085e11f476534c8d778741659a8a9c809",
+      "hard_break_lines": []
+    },
+    {
+      "file": "outputs/rewrite.main-before.md",
+      "timestamp_utc": "2026-12-17T08:21:59.2369824Z",
+      "characters": 1674,
+      "raw_sha256": "056bca229c02a16fe844403ec66cc66fe2f06686d165adf77b36ff7710c9f3d0",
+      "hard_break_lines": []
+    },
+    {
+      "file": "outputs/rewrite.main-retest.md",
+      "timestamp_utc": "2026-12-17T08:26:49.0440256Z",
+      "characters": 103,
+      "raw_sha256": "c7e8c2246b975490eb0a710cf0cae6cdef5ec0fc3b6c6314b95f83a46681a6a8",
+      "hard_break_lines": []
+    },
+    {
+      "file": "outputs/rewrite.main-final.md",
+      "timestamp_utc": "2026-12-17T08:28:09.0036237Z",
+      "characters": 129,
+      "raw_sha256": "0cd5d4fb0c205d0d2a86bcb89428051d65d00749ee330c48e75789dcfb40b320",
+      "hard_break_lines": []
+    }
+  ]
+}
